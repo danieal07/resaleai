@@ -1,0 +1,32 @@
+# ============================================================
+# ML Service Requirements
+# Python 3.13+ compatible (torch 2.6.0+ required for Python 3.13)
+# ============================================================
+
+# Web framework
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+python-multipart>=0.0.12
+
+# Image processing
+Pillow>=11.0.0
+opencv-python-headless>=4.10.0.84
+
+# Numerics — numpy 2.x required for Python 3.13
+numpy>=2.0.0
+
+# PyTorch — 2.6.0 is the FIRST release supporting Python 3.13
+# torchvision must match torch major.minor version
+torch>=2.6.0
+torchvision>=0.21.0
+
+# ML utilities
+scikit-learn>=1.5.2
+
+# HTTP / scraping (for training data collection)
+requests>=2.32.3
+beautifulsoup4>=4.12.3
+
+# AI provider integrations
+anthropic>=0.39.0
+google-auth>=2.36.0

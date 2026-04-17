@@ -1,0 +1,56 @@
+/.venv
+venv/
+node_modules/
+/frontend/node_modules/
+/backend/*/target/
+/backend/*/bin/
+/ml-service/.venv
+/ml-service/weights/
+/data/uploads/
+/data/resale.duckdb
+*.log
+*.pyc
+__pycache__/
+dist/
+.env
+.DS_Store# Environment
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Data
+data/resale.duckdb
+data/resale.duckdb.wal
+data/uploads/*
+!data/uploads/.gitkeep
+data/training/
+
+# Logs
+logs/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# ML weights
+ml-service/app/weights/*.pt
+ml-service/app/weights/*.pth
+
+# PID tracking
+.service_pids
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Credentials
+service-account.json
+*.pem
+*.key

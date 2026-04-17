@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-neural-bg text-on-surface font-body antialiased;
+    min-height: 100vh;
+  }
+
+  /* Scrollbar styling */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0b1326;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #434656;
+    border-radius: 3px;
+  }
+}
+
+@layer components {
+  /* Glassmorphism */
+  .glass {
+    @apply bg-neural-surface-container/60 backdrop-blur-glass;
+  }
+
+  .glass-lg {
+    @apply bg-neural-surface-container/60 backdrop-blur-glass-lg;
+  }
+
+  /* Primary CTA glow */
+  .btn-primary {
+    @apply bg-primary-container text-primary-on-container px-6 py-3 rounded-atelier font-display font-semibold
+           transition-all duration-300 hover:shadow-[0_0_20px_rgba(0,82,255,0.4)];
+    background: linear-gradient(135deg, #0052ff, #b7c4ff20);
+  }
+
+  .btn-secondary {
+    @apply bg-neural-surface-bright text-on-surface px-6 py-3 rounded-atelier font-display font-medium
+           transition-all duration-200 hover:bg-neural-surface-highest;
+  }
+
+  .btn-success {
+    @apply bg-tertiary-container text-tertiary-on-container px-6 py-3 rounded-atelier font-display font-semibold
+           transition-all duration-200 hover:shadow-[0_0_15px_rgba(78,222,163,0.3)];
+  }
+
+  /* Card with tonal layering */
+  .card {
+    @apply bg-neural-surface-highest rounded-atelier-lg p-6;
+  }
+
+  /* Input fields */
+  .input-field {
+    @apply w-full bg-neural-bg text-on-surface rounded-atelier px-4 py-3
+           focus:outline-none focus:ring-1 focus:ring-primary/40
+           focus:shadow-[inset_0_0_10px_rgba(183,196,255,0.1)]
+           placeholder:text-on-surface-variant/50 transition-all;
+  }
+
+  /* AI glow effect */
+  .ai-glow {
+    box-shadow: 0 0 15px rgba(183, 196, 255, 0.3);
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "cnn": {
+    "accuracy": 0.9969,
+    "damage_r2": 0.8933,
+    "damage_mae": 0.0742
+  },
+  "svm": {
+    "accuracy": 0.9766,
+    "damage_r2": 0.9346,
+    "damage_mae": 0.059
+  },
+  "graphsage": {
+    "trend_accuracy": 0.8368,
+    "resale_ratio_r2": 0.9045,
+    "resale_ratio_mae": 0.0412,
+    "price_r2": 0.9107,
+    "price_mae_inr": 5731.59,
+    "price_rmse_inr": 8331.78
+  },
+  "gcn": {
+    "trend_accuracy": 0.8507,
+    "resale_ratio_r2": 0.8975,
+    "resale_ratio_mae": 0.0431,
+    "price_r2": 0.9123,
+    "price_mae_inr": 5712.35,
+    "price_rmse_inr": 8258.85
+  },
+  "mlp": {
+    "trend_accuracy": 0.8333,
+    "resale_ratio_r2": 0.9084,
+    "resale_ratio_mae": 0.0404,
+    "price_r2": 0.9109,
+    "price_mae_inr": 5746.1,
+    "price_rmse_inr": 8324.9
+  },
+  "hybrid": {
+    "price_r2": 0.9252,
+    "price_mae_inr": 5255.0,
+    "price_rmse_inr": 7625.0
+  },
+  "rf": {
+    "price_r2": 0.9786,
+    "price_mae_inr": 2852.0,
+    "price_rmse_inr": 4077.0
+  }
+}

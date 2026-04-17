@@ -1,0 +1,259 @@
+AI-Driven Resale Price Intelligence System (Product Service Focus)
+
+⸻
+
+1.⁠ ⁠🎯 System Overview
+
+The system is an AI-powered resale platform where:
+	•	Sellers upload product images (mobile/laptop)
+	•	System evaluates condition + market trends
+	•	AI suggests optimal selling price
+	•	Admin verifies listings
+	•	Buyers browse and purchase
+
+👉 This aligns with your architecture described in your report (CNN + GNN + backend + frontend)  ￼
+
+⸻
+
+2.⁠ ⁠🧩 Functional Workflow (Your Steps Structured)
+
+⸻
+
+✅ Step 1: Product Upload & Metadata Collection
+
+Features:
+	•	Seller uploads:
+	•	Product images
+	•	Model number
+	•	Brand
+	•	Usage (years)
+	•	Repairs/fixes
+	•	Accessories
+
+Smart Validation:
+	•	Model number verification:
+	•	API-based (if possible)
+	•	OR internal dataset lookup
+
+Output:
+	•	Structured product data stored in DB
+
+⸻
+
+✅ Step 2: Image Processing (CNN)
+
+Features:
+	•	Detect:
+	•	Cracks
+	•	Scratches
+	•	Physical damage
+	•	Generate:
+	•	Damage score (0–1)
+	•	Crack severity (%)
+	•	Quality rating
+
+👉 Based on your report:
+	•	CNN extracts visual features & condition score  ￼
+
+⸻
+
+✅ Step 3: Market Intelligence (GNN)
+
+Features:
+	•	Analyze:
+	•	Similar products
+	•	Market price trends
+	•	Brand depreciation
+	•	Example:
+	•	iPhone → price drops yearly
+
+GNN Relationships:
+	•	Product ↔️ Brand
+	•	Product ↔️ Seller
+	•	Product ↔️ Market demand
+
+👉 As mentioned in your report:
+	•	GraphSAGE captures competition & similarity  ￼
+
+⸻
+
+✅ Step 4: Price Prediction
+
+Inputs:
+	•	Image quality score
+	•	Product metadata
+	•	Market trends
+
+Output:
+	•	Predicted price range
+	•	Confidence score
+	
+
+⸻
+
+✅ Step 5: Seller Flow
+
+Features:
+	•	Seller must:
+	•	Register/login
+	•	Can:
+	•	Upload product
+	•	View AI price
+	•	Decide to list or not
+
+⸻
+
+✅ Step 6: Admin Flow
+
+Features:
+	•	Verify product listings
+	•	Approve/reject items
+	•	Detect fraud
+
+⸻
+
+✅ Step 7: Buyer Flow
+
+Features:
+	•	Register/login
+	•	Browse marketplace
+	•	View:
+	•	Product details
+	•	AI price insights
+	•	Purchase products
+
+⸻
+
+3.⁠ ⁠🏗️ System Architecture
+
+Architecture Type:
+	•	Microservices-based 
+
+Components:
+	•	Frontend (React)
+	•	Backend (Spring Boot)
+	•	ML Service (Python FastAPI)
+	•	Database (PostgreSQL)
+
+ ￼
+
+⸻
+
+4.⁠ ⁠🛠️ Technology Stack
+
+🔹 Frontend
+	•	React.js
+	•	Material UI / Tailwind CSS
+	•	Axios (API calls)
+
+⸻
+
+🔹 Backend (Spring Boot)
+	•	Java 21
+	•	Spring Boot
+	•	Spring Security (JWT)
+	•	Hibernate (JPA)
+	•	Maven
+
+⸻
+
+🔹 Machine Learning
+	•	Python
+	•	FastAPI
+	•	PyTorch / TensorFlow
+	•	OpenCV
+	•	NumPy, Pandas
+
+⸻
+
+🔹 Database
+	•	PostgreSQL
+
+
+⸻
+
+🔹 Tools
+	•	Git (version control)
+	•	Postman (API testing)
+	•	VS Code / IntelliJ
+
+⸻
+
+5.⁠ ⁠🔐 User Roles (IMPORTANT)
+
+👤 Seller
+	•	Upload product
+	•	View AI price
+	•	List product
+
+🛒 Buyer
+	•	Browse products
+	•	View details
+	•	Purchase
+
+🛡️ Admin
+	•	Approve listings
+	•	Monitor fraud
+	•	Manage users
+
+
+
+⸻
+
+6.⁠ ⁠📦 Modules Breakdown
+
+🔹 Product Service (Main Focus)
+	•	Product upload
+	•	Validation
+	•	Image storage
+	•	Metadata handling
+
+🔹 Pricing Service
+	•	Calls ML API
+	•	Stores predictions
+	•	Caching
+
+🔹 Auth Service
+	•	JWT authentication
+	•	Role-based access
+
+🔹 Admin Service
+	•	Moderation
+	•	Fraud detection
+
+🔹 ML Service
+	•	CNN → Image analysis
+	•	GNN → Market analysis
+
+⸻
+
+7.⁠ ⁠⚙️ Non-Functional Requirements
+	•	Performance:
+	•	Response < 2 seconds
+	•	Scalability:
+	•	Microservices architecture
+	•	Security:
+	•	JWT authentication
+	•	Reliability:
+	•	Error handling & validation
+	•	Maintainability:
+	•	Modular services
+
+⸻
+
+8.⁠ ⁠📊 Data Requirements
+
+Product Data:
+	•	Model number
+	•	Brand
+	•	Category (mobile/laptop)
+	•	Usage years
+	•	Repair history
+
+Image Data:
+	•	Uploaded images
+	•	Processed features
+
+Market Data:
+	•	Historical prices
+	•	Competitor listings
